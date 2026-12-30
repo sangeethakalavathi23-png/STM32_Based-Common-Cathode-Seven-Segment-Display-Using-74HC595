@@ -70,3 +70,7 @@ Successfully implemented and simulated a Common Cathode Seven-Segment Display co
 
 This project provided practical experience in interfacing external digital hardware with an STM32 microcontroller. It strengthened my understanding of shift register operation, serial data transmission, and digital display control using Embedded C.
 
+## Project Demo
+
+https://drive.google.com/drive/folders/1-WLfAUeBnIP9B8iIxiwwvsPzvig6JX3E?usp=sharing
+
